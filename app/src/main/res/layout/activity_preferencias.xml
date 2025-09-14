@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <CheckBox
+            android:id="@+id/checkRecordar"
+            android:text="Recordar sesión"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroup">
+            <RadioButton
+                android:id="@+id/radioOpcionA"
+                android:text="Opción A"/>
+            <RadioButton
+                android:id="@+id/radioOpcionB"
+                android:text="Opción B"/>
+        </RadioGroup>
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:progress="40"/>
+
+        <RatingBar
+            android:id="@+id/ratingBar"
+            android:numStars="5"
+            android:stepSize="1"/>
+
+        <ImageView
+            android:id="@+id/imgDecorativa"
+            android:src="@mipmap/ic_launcher"
+            android:layout_width="100dp"
+            android:layout_height="100dp"/>
+    </LinearLayout>
+</ScrollView>
